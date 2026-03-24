@@ -1,0 +1,300 @@
+
+┌─────────────────────────────────────────────────────────┐
+│ A new version of Flutter is available!                  │
+│                                                         │
+│ To update to the latest version, run "flutter upgrade". │
+└─────────────────────────────────────────────────────────┘
+Resolving dependencies...
+Downloading packages...
+  _flutterfire_internals 1.3.47 (1.3.67 available)
+  app_badge_plus 1.2.6 (1.2.7 available)
+  archive 3.6.1 (4.0.9 available)
+  args 2.6.0 (2.7.0 available)
+  back_button_interceptor 7.0.3 (8.0.4 available)
+  carousel_slider 5.0.0 (5.1.2 available)
+  characters 1.4.0 (1.4.1 available)
+  checked_yaml 2.0.3 (2.0.4 available)
+  connectivity_plus 6.1.0 (7.0.0 available)
+  cross_file 0.3.4+2 (0.3.5+2 available)
+  crypto 3.0.6 (3.0.7 available)
+  csslib 0.17.3 (1.0.2 available)
+  dbus 0.7.10 (0.7.12 available)
+  equatable 2.0.7 (2.0.8 available)
+  ffi 2.1.3 (2.2.0 available)
+  file_picker 8.1.4 (10.3.10 available)
+  file_selector_linux 0.9.3+2 (0.9.4 available)
+  file_selector_macos 0.9.4+2 (0.9.5 available)
+  file_selector_platform_interface 2.6.2 (2.7.0 available)
+  file_selector_windows 0.9.3+3 (0.9.3+5 available)
+  firebase_auth 5.3.4 (6.2.0 available)
+  firebase_auth_platform_interface 7.4.10 (8.1.7 available)
+  firebase_auth_web 5.13.5 (6.1.3 available)
+  firebase_core 3.8.1 (4.5.0 available)
+  firebase_core_platform_interface 5.3.1 (6.0.2 available)
+  firebase_core_web 2.18.2 (3.5.0 available)
+  firebase_messaging 15.1.6 (16.1.2 available)
+  firebase_messaging_platform_interface 4.5.49 (4.7.7 available)
+  firebase_messaging_web 3.9.5 (4.1.3 available)
+  flutter_facebook_auth 7.1.1 (7.1.5 available)
+  flutter_html 3.0.0-beta.2 (3.0.0 available)
+  flutter_keyboard_visibility_temp_fork 0.1.4 (0.1.5 available)
+  flutter_launcher_icons 0.14.2 (0.14.4 available)
+  flutter_lints 5.0.0 (6.0.0 available)
+  flutter_local_notifications 18.0.1 (21.0.0 available)
+  flutter_local_notifications_linux 5.0.0 (8.0.0 available)
+  flutter_local_notifications_platform_interface 8.0.0 (11.0.0 available)
+  flutter_plugin_android_lifecycle 2.0.23 (2.0.33 available)
+  flutter_quill 11.4.1 (11.5.0 available)
+  flutter_quill_delta_from_html 1.4.3 (1.5.3 available)
+  flutter_secure_storage 9.2.2 (10.0.0 available)
+  flutter_secure_storage_linux 1.2.1 (3.0.0 available)
+  flutter_secure_storage_macos 3.1.2 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.0.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.0 available)
+  flutter_secure_storage_windows 3.1.2 (4.1.0 available)
+  flutter_swipable 1.2.1 (discontinued)
+  google_identity_services_web 0.3.3 (0.3.3+1 available)
+  google_sign_in 6.2.2 (7.2.0 available)
+  google_sign_in_android 6.1.34 (7.2.9 available)
+  google_sign_in_ios 5.7.8 (6.3.0 available)
+  google_sign_in_platform_interface 2.4.5 (3.1.0 available)
+  google_sign_in_web 0.12.4+3 (1.1.2 available)
+  html 0.15.4 (0.15.6 available)
+  http 1.2.2 (1.6.0 available)
+  http_parser 4.0.2 (4.1.2 available)
+  image 4.3.0 (4.8.0 available)
+  image_picker 0.8.9 (1.2.1 available)
+  image_picker_android 0.8.12+18 (0.8.13+14 available)
+  image_picker_for_web 2.2.0 (3.1.1 available)
+  image_picker_ios 0.8.12+1 (0.8.13+6 available)
+  image_picker_linux 0.2.1+1 (0.2.2 available)
+  image_picker_macos 0.2.1+1 (0.2.2+1 available)
+  image_picker_platform_interface 2.10.0 (2.11.1 available)
+  image_picker_windows 0.2.1+1 (0.2.2 available)
+  intl_phone_number_input 0.7.4 (0.7.5 available)
+  js 0.6.7 (0.7.2 available)
+  json_annotation 4.9.0 (4.11.0 available)
+  lints 5.0.0 (6.1.0 available)
+  logger 2.5.0 (2.6.2 available)
+  markdown 7.2.2 (7.3.0 available)
+  matcher 0.12.17 (0.12.19 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.1 available)
+  mime 1.0.6 (2.0.0 available)
+  one_context 4.0.0 (4.1.0 available)
+  package_info_plus 8.1.1 (9.0.0 available)
+  package_info_plus_platform_interface 3.0.1 (3.2.1 available)
+  path_provider_android 2.2.15 (2.2.22 available)
+  path_provider_foundation 2.4.1 (2.6.0 available)
+  petitparser 6.0.2 (7.0.2 available)
+  pinput 5.0.0 (6.0.2 available)
+  quill_native_bridge 11.0.1 (11.1.0 available)
+  quill_native_bridge_linux 0.0.1 (0.0.2 available)
+  quill_native_bridge_windows 0.0.1 (0.0.2 available)
+  rename 3.0.2 (3.1.0 available)
+  shared_preferences 2.3.3 (2.5.4 available)
+  shared_preferences_android 2.3.4 (2.4.21 available)
+  shared_preferences_foundation 2.5.3 (2.5.6 available)
+  shared_preferences_web 2.4.2 (2.4.3 available)
+  smooth_page_indicator 1.2.0+3 (2.0.1 available)
+  source_span 1.10.1 (1.10.2 available)
+  sqflite 2.4.1 (2.4.2 available)
+  sqflite_android 2.4.0 (2.4.2+3 available)
+  sqflite_common 2.5.4+6 (2.5.6 available)
+  sqflite_darwin 2.4.1 (2.4.2 available)
+  synchronized 3.3.0+3 (3.4.0 available)
+  test_api 0.7.7 (0.7.10 available)
+  timezone 0.10.0 (0.11.0 available)
+  url_launcher 6.3.1 (6.3.2 available)
+  url_launcher_android 6.3.14 (6.3.28 available)
+  url_launcher_ios 6.3.2 (6.4.1 available)
+  url_launcher_linux 3.2.1 (3.2.2 available)
+  url_launcher_macos 3.2.2 (3.2.5 available)
+  url_launcher_web 2.3.3 (2.4.2 available)
+  url_launcher_windows 3.1.3 (3.1.5 available)
+  uuid 4.5.1 (4.5.3 available)
+  vm_service 15.0.0 (15.0.2 available)
+  web 1.1.0 (1.1.1 available)
+  webview_flutter 4.10.0 (4.13.1 available)
+  webview_flutter_android 4.1.0 (4.10.13 available)
+  webview_flutter_platform_interface 2.10.0 (2.14.0 available)
+  webview_flutter_wkwebview 3.16.3 (3.24.0 available)
+  win32 5.9.0 (6.0.0 available)
+  xml 6.5.0 (6.6.1 available)
+  yaml 3.1.2 (3.1.3 available)
+Got dependencies!
+1 package is discontinued.
+115 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Launching lib\main.dart on RMX3780 in debug mode...
+Running Gradle task 'assembleDebug'...                          
+Warning: Flutter support for your project's Gradle version (8.4.0) will soon be dropped. Please upgrade your Gradle version to a version of at least 8.7.0 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's gradle version is typically defined in the gradle wrapper file. By default, this can be found at C:\Users\user\Desktop\MatrimonialFlutterApp\android/gradle/wrapper/gradle-wrapper.properties. 
+For more information, see https://docs.gradle.org/current/userguide/gradle_wrapper.html.
+
+Warning: Flutter support for your project's Android Gradle Plugin version (Android Gradle Plugin version 8.3.0) will soon be dropped. Please upgrade your Android Gradle Plugin version to a version of at least Android Gradle Plugin version 8.6.0 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's AGP version is typically defined in the plugins block of the `settings.gradle` file (C:\Users\user\Desktop\MatrimonialFlutterApp\android/settings.gradle), by a plugin with the id of com.android.application. 
+If you don't see a plugins block, your project was likely created with an older template version. In this case it is most likely defined in the top-level build.gradle file (C:\Users\user\Desktop\MatrimonialFlutterApp\android/build.gradle) by the following line in the dependencies block of the buildscript: "classpath 'com.android.tools.build:gradle:<version>'".
+
+Warning: Flutter support for your project's Kotlin version (1.9.10) will soon be dropped. Please upgrade your Kotlin version to a version of at least 2.1.0 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's KGP version is typically defined in the plugins block of the `settings.gradle` file (C:\Users\user\Desktop\MatrimonialFlutterApp\android/settings.gradle), by a plugin with the id of org.jetbrains.kotlin.android. 
+If you don't see a plugins block, your project was likely created with an older template version, in which case it is most likely defined in the top-level build.gradle file (C:\Users\user\Desktop\MatrimonialFlutterApp\android/build.gradle) by the ext.kotlin_version property.
+
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+Running Gradle task 'assembleDebug'...                            222.5s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           4.8s
+D/FlutterJNI(13735): Beginning load of flutter...
+D/FlutterJNI(13735): flutter (null) was loaded normally!
+I/flutter (13735): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+I/flutter (13735): {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","membership":2,"email_verified_at":"2025-12-15T06:24:33.000000Z","photo_approved":1,"blocked":0,"deactivated":0,"approved":1,"email":"SHADHIYA2002@gmail.com","birthday":23,"height":"5'4","marital_status_id":{"id":1,"name":"Unmarried"},"avatar":"","avatar_original":"","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:15 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 994, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 94, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:15 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 994, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 94, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:15 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 993, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 94, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:15 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 992, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 94, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/countries
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/countries
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:18 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 989, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 3041, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"data":[{"id":1,"name":"Afghanistan","code":"AF"},{"id":2,"name":"Albania","code":"AL"},{"id":3,"name":"Algeria","code":"DZ"},{"id":4,"name":"American Samoa","code":"AS"},{"id":5,"name":"Andorra","code":"AD"},{"id":6,"name":"Angola","code":"AO"},{"id":7,"name":"Anguilla","code":"AI"},{"id":8,"name":"Antarctica","code":"AQ"},{"id":9,"name":"Antigua And Barbuda","code":"AG"},{"id":10,"name":"Argentina","code":"AR"},{"id":11,"name":"Armenia","code":"AM"},{"id":12,"name":"Aruba","code":"AW"},{"id":13,"name":"Australia","code":"AU"},{"id":14,"name":"Austria","code":"AT"},{"id":15,"name":"Azerbaijan","code":"AZ"},{"id":16,"name":"Bahamas The","code":"BS"},{"id":17,"name":"Bahrain","code":"BH"},{"id":18,"name":"Bangladesh","code":"BD"},{"id":19,"name":"Barbados","code":"BB"},{"id":20,"name":"Belarus","code":"BY"},{"id":21,"name":"Belgium","code":"BE"},{"id":22,"name":"Belize","code":"BZ"},{"id":23,"name":"Benin","code":"BJ"},{"id":24,"name":"Bermuda","code":"BM"},{"id":25,"name":"Bhutan"
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:18 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 985, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 94, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:18 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 982, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 94, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:18 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 982, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 94, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:18 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 982, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 94, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/member/matched-profile
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/member/matched-profile
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:19 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 982, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 826, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"data":[{"user_id":504,"code":"IM202503504","membership":1,"name":"MUHAMMED JALAL","photo":"https:\/\/www.inamatrimony.com\/public\/assets\/img\/avatar-place.png","age":26,"height":"5'8","marital_status":"Unmarried","religion":"Islam","caste":"Sunni, ","sub_caste":"muslim","report_status":false,"shortlist_status":0,"profile_view_request_status":false,"gallery_view_request_status":false},{"user_id":121,"code":"IM202502121","membership":1,"name":"AJMAL KOZHIKKODE","photo":"https:\/\/www.inamatrimony.com\/public\/assets\/img\/avatar-place.png","age":30,"height":"5'8","marital_status":"Unmarried","religion":"Islam","caste":"Sunni, ","sub_caste":"muslim","report_status":false,"shortlist_status":0,"profile_view_request_status":false,"gallery_view_request_status":false},{"user_id":124,"code":"IM202502124","membership":1,"name":"ANAS NADAPUAM","photo":"https:\/\/www.inamatrimony.com\/public\/assets\/img\/avatar-place.png","age":31,"height":"5'11","marital_status":"Unmarried","religion":"I
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): HOME_REPO: matched-profile fetched, length=7698
+I/flutter (13735): HOME_REPO: Total matched: 20
+I/flutter (13735): HOME_REPO: Returning 20 members for page=1
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:19 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 981, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 94, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === ==================
+I/flutter (13735): === API RESPONSE === URL: https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === REQUEST: GET https://www.inamatrimony.com/api/app-check
+I/flutter (13735): === API RESPONSE === Status Code: 200
+I/flutter (13735): === API RESPONSE === Headers: {connection: Keep-Alive, cache-control: no-cache, private, x-ratelimit-limit: 1000, access-control-allow-origin: *, date: Sat, 14 Mar 2026 10:28:20 GMT, content-encoding: gzip, vary: Accept-Encoding, panel: hpanel, x-ratelimit-remaining: 979, content-type: application/json, platform: hostinger, server: LiteSpeed, x-powered-by: PHP/8.2.28, alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46", keep-alive: timeout=5, max=100, content-length: 94, retry-after: 60, content-security-policy: upgrade-insecure-requests}
+I/flutter (13735): === API RESPONSE === Body: {"id":26301,"type":"member","name":"SHADHIYA SHAJAHAN","phone":"+918891189602"}
+I/flutter (13735): === API RESPONSE === ==================
+Syncing files to device RMX3780...                              
+D/VRI[MainActivity](13735): onFocusEvent false
+D/OplusGraphicsEvent(13735): FRTC rate change to 30 
+I/GuiUtils(13735): VRR [FRTC] s client update frtcRate from 0 to 30
+D/OplusScrollToTopManager(13735): com.inamatrimony/com.inamatrimony.MainActivity,This DecorView@68a8782[MainActivity] change focus to false
+D/ScrollOptim [SceneManager](13735): updateCurrentActivity: mCurrentActivityName=null, isOptEnable=true, isAnimAheadEnable=true, isFrameInsertEnable=true, InsertNum=1, isEnabledForScrollChanged=false
+E/AbstractWindowedCursor_getLongdebug(13735): Error_Msg read row:0columnIndex:0
+D/VRI[MainActivity](13735): dispatchAppVisibility visible:false
+D/OplusGraphicsEvent(13735): FRTC rate change to 0 
+I/GuiUtils(13735): VRR [FRTC] s client update frtcRate from 30 to 0
+I/SurfaceView(13735): 151634547 surfaceDestroyed
+D/BLASTBufferQueue(13735): [SurfaceView[com.inamatrimony/com.inamatrimony.MainActivity]#1](f:0,a:2) destructor()
+D/BufferQueueConsumer(13735): [SurfaceView[com.inamatrimony/com.inamatrimony.MainActivity]#1(BLAST Consumer)1](id:35a700000001,api:0,p:-1,c:13735) disconnect
+D/SurfaceView(13735): 59448491positionLost mSurfaceControl is null return;
+D/OpenGLRenderer(13735): RenderProxy::destroy: this=0xb400007cf404bc00, mContext=0xb400007cc49e8a40
+D/OpenGLRenderer(13735): SkiaOpenGLPipeline::setSurface: this=0xb400007d60c99700, surface=NULL
+D/VRI[MainActivity](13735): relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2400), mLastSurfaceSize:Point(1080, 2400), mWidth:1080, mHeight:2400, requestedWidth:1080, requestedHeight:2400, transformHint:0, lastTransformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, useBlast:true, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2400] display=[0,0][1080,2400] parentFrame=[0,0][0,0] parentClippedByDisplayCutout=false}, params:null
+D/BLASTBufferQueue(13735): [VRI[MainActivity][com.inamatrimony/com.inamatrimony.MainActivity]#0](f:0,a:3) destructor()
+D/BufferQueueConsumer(13735): [VRI[MainActivity][com.inamatrimony/com.inamatrimony.MainActivity]#0(BLAST Consumer)0](id:35a700000000,api:0,p:-1,c:13735) disconnect
+D/VRI[MainActivity](13735): setWindowStopped stopped:true
+Syncing files to device RMX3780...                                 567ms
+
+Flutter run key commands.
+r Hot reload. 
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on RMX3780 is available at: http://127.0.0.1:63134/qUBzT50s7uY=/
+The Flutter DevTools debugger and profiler on RMX3780 is available at: http://127.0.0.1:63134/qUBzT50s7uY=/devtools/?uri=ws://127.0.0.1:63134/qUBzT50s7uY=/ws
+I/FA      (13735): Application backgrounded at: timestamp_millis: 1773484134875
+D/ActivityThread(13735): do gfx trim 40 success
+E/com.facebook.GraphResponse(13735): {HttpStatus: 400, errorCode: 200, subErrorCode: -1, errorType: OAuthException, errorMessage: API access deactivated. To reactivate, go to developer.facebook.com and complete developer registration.}
+E/com.facebook.GraphResponse(13735): {HttpStatus: 400, errorCode: 200, subErrorCode: -1, errorType: OAuthException, errorMessage: API access deactivated. To reactivate, go to developer.facebook.com and complete developer registration.}
+E/com.facebook.GraphResponse(13735): {HttpStatus: 400, errorCode: 200, subErrorCode: -1, errorType: OAuthException, errorMessage: API access deactivated. To reactivate, go to developer.facebook.com and complete developer registration.}
+E/com.facebook.GraphResponse(13735): {HttpStatus: 400, errorCode: 200, subErrorCode: -1, errorType: OAuthException, errorMessage: API access deactivated. To reactivate, go to developer.facebook.com and complete developer registration.}
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:com.google.android.gms.auth_account_client is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:com.google.apps.drive.android.library.device is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:com.google.android.gms.clearcut_client is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+E/FlutterLoader(28572): External path /libclassroom_prod_android_library_flutter_artifacts.so rejected; not overriding aot-shared-library-name.
+W/FlutterLoader(28572): Skipping unsafe AOT shared library name flag: libclassroom_prod_android_library_flutter_artifacts.so. Please ensure that the library is vetted and placed in your application's internal storage.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:apps.drive.cello.android is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.surveys is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.android.vending.derived.apk.id is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.performance.primes is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.onegoogle is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.android.stamp.source is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.android.vending.splits.required is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.version is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.mlkit.vision.DEPENDENCIES is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.notifications.platform is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.android.vending.splits is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.mdi.sync is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.android.stamp.type is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.consentverifier is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+W/FlutterLoader(28572): Flag with metadata key com.google.android.gms.phenotype.registration.xml:com.google.classroom.mobile is not recognized. Please ensure that the flag is defined in the FlutterShellArgs.
+I/flutter (28572): [IMPORTANT:flutter/shell/common/shell.cc(528)] [Action Required]: Impeller opt-out deprecated.
+I/flutter (28572):     The application opted out of Impeller by either using the
+I/flutter (28572):     `--no-enable-impeller` flag or the
+I/flutter (28572):     `io.flutter.embedding.android.EnableImpeller` `AndroidManifest.xml` entry.
+I/flutter (28572):     These options are going to go away in an upcoming Flutter release. Remove
+I/flutter (28572):     the explicit opt-out. If you need to opt-out, please report a bug describing
+I/flutter (28572):     the issue.
+I/flutter (28572): 
+I/flutter (28572):     https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+I/flutter (28572): 
+Lost connection to device.

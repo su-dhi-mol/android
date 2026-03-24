@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891090667345",
+    "project_id": "inamatrimonial-8ae84",
+    "storage_bucket": "inamatrimonial-8ae84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891090667345:android:4dcef1611028f96fdf7570",
+        "android_client_info": {
+          "package_name": "com.inamatrimony"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBF-LH2Euz0v_tkNH7IVDs735sxUjG_9ZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

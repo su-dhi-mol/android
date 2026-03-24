@@ -1,0 +1,11 @@
+--------- beginning of main
+03-13 14:43:58.529  5633  5633 I flutter : [IMPORTANT:flutter/shell/common/shell.cc(528)] [Action Required]: Impeller opt-out deprecated.
+03-13 14:43:58.529  5633  5633 I flutter :     The application opted out of Impeller by either using the
+03-13 14:43:58.529  5633  5633 I flutter :     `--no-enable-impeller` flag or the
+03-13 14:43:58.529  5633  5633 I flutter :     `io.flutter.embedding.android.EnableImpeller` `AndroidManifest.xml` entry.
+03-13 14:43:58.529  5633  5633 I flutter :     These options are going to go away in an upcoming Flutter release. Remove
+03-13 14:43:58.529  5633  5633 I flutter :     the explicit opt-out. If you need to opt-out, please report a bug describing
+03-13 14:43:58.529  5633  5633 I flutter :     the issue.
+03-13 14:43:58.529  5633  5633 I flutter : 
+03-13 14:43:58.529  5633  5633 I flutter :     https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+03-13 14:43:58.529  5633  5633 I flutter : 
